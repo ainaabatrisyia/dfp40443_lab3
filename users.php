@@ -3,7 +3,7 @@
 // Jana hash anda sendiri dalam Amali 2 | Generate your own hash in Lab task 2
 return [
  'ali@example.com' => [
- 'name' => 'Ali bin Abu',
+ 'name' => '<b>Ali</b>',
  'hash' => '$2y$10$V16ygGoa0KX6.rfXvtiYsu97JSFxsw69eWHSEye9JE9LwGmRHdn4C',
  ],
 ];
