@@ -1,5 +1,5 @@
 <?php
-const TIMEOUT = 900; // 15 minit, dalam saat | 15 minutes, in seconds
+const TIMEOUT = 10; // 10 detik | 10 seconds
 date_default_timezone_set('Asia/Kuala_Lumpur');
 // Kuki sesi yang selamat | A secure session cookie
 session_set_cookie_params([
@@ -22,7 +22,7 @@ function require_login(): void
  header('Location: login.php?error=login');
  exit;
  }
- if (time() - $_SESSION['last_activity'] > TIMEOUT) {
+ if (time() - ($_SESSION['last_activity'] ?? 0) > TIMEOUT) {
  end_session();
  header('Location: login.php?error=timeout');
  exit;
